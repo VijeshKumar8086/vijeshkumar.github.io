@@ -128,17 +128,17 @@
             <p>Have a project or question? Send me a message.</p>
         </div>
 
-        <form class="contact-form panel" id="contactForm" novalidate>
+        <form class="contact-form panel" id="contactForm" action="https://formspree.io/f/xaejynlp" method="POST" novalidate>
             <label for="name">Your name</label>
-            <input id="name" type="text" placeholder="Enter your name" required>
+            <input id="name" name="name" type="text" placeholder="Enter your name" required>
             <small class="error" id="nameError"></small>
 
             <label for="email">Email address</label>
-            <input id="email" type="email" placeholder="name@example.com" required>
+            <input id="email" name="email" type="email" placeholder="name@example.com" required>
             <small class="error" id="emailError"></small>
 
             <label for="message">Message</label>
-            <textarea id="message" rows="5" maxlength="300" placeholder="Write between 10 and 300 characters..." required></textarea>
+            <textarea id="message" name="message" rows="5" maxlength="300" placeholder="Write between 10 and 300 characters..." required></textarea>
             <small class="counter" id="messageCount">0 / 300</small>
             <small class="error" id="messageError"></small>
 
