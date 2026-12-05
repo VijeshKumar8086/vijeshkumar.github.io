@@ -5,7 +5,7 @@
         "category": "Data Pipelines",
         "description": "Python tools that automate personal finance work: a budget tracker, an invoice generator and a bank statement cleaner, with Excel and PDF output.",
         "tags": ["Python", "openpyxl", "ReportLab"],
-        "image": "img/pipeline.svg",
+        "image": "img/automation.jpeg",
         "link": "https://github.com/VijeshKumar8086/finance_automation_system"
     },
     {
@@ -14,7 +14,7 @@
         "category": "Data Pipelines",
         "description": "Cleans raw bank statement data: fixes date parsing errors, handles missing values and prepares tidy tables for reporting.",
         "tags": ["Python", "Data Cleaning", "Excel"],
-        "image": "img/pipeline.svg",
+        "image": "img/bank_statements.jpeg",
         "link": "https://github.com/VijeshKumar8086/finance_automation_system"
     },
     {
@@ -32,7 +32,7 @@
         "category": "Machine Learning",
         "description": "Flags unusual transactions with IQR-based outlier detection, chosen over a 3x standard deviation rule because financial data is skewed.",
         "tags": ["Python", "Statistics", "Anomaly Detection"],
-        "image": "img/ml.svg",
+        "image": "img/ml.jpeg",
         "link": "https://github.com/VijeshKumar8086/finance_automation_system"
     },
     {
@@ -41,7 +41,7 @@
         "category": "Web Development",
         "description": "This site: a responsive single-page portfolio built with plain HTML, CSS and JavaScript modules, with project data loaded using fetch.",
         "tags": ["HTML", "CSS", "JavaScript", "Modules"],
-        "image": "img/web.svg",
-        "link": "#"
+        "image": "img/web.jpeg",
+        "link": "https://vijeshkumar8086.github.io/vijeshkumar.github.io/"
     }
 ]
