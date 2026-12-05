@@ -23,7 +23,7 @@
         "category": "Data Pipelines",
         "description": "Generates formatted PDF invoices from structured data using ReportLab.",
         "tags": ["Python", "ReportLab", "PDF"],
-        "image": "img/pipeline.svg",
+        "image": "img/automation.jpeg",
         "link": "https://github.com/VijeshKumar8086/finance_automation_system"
     },
     {
@@ -32,7 +32,7 @@
         "category": "Machine Learning",
         "description": "Flags unusual transactions with IQR-based outlier detection, chosen over a 3x standard deviation rule because financial data is skewed.",
         "tags": ["Python", "Statistics", "Anomaly Detection"],
-        "image": "img/ml.jpeg",
+        "image": "img/ML.jpg",
         "link": "https://github.com/VijeshKumar8086/finance_automation_system"
     },
     {
