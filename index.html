@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portfolio_Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        // Apply the saved theme before the page is drawn (prevents a dark flash).
+        if (localStorage.getItem("portfolio-theme") === "light") {
+            document.documentElement.classList.add("light");
+        }
+    </script>
+</head>
+<body>
+
+<header class="site-header">
+    <nav class="nav container">
+        <a class="logo" href="#home">Vijesh<span>.ui</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+        <div class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#projects">Projects</a>
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">&#127774;</button>
+    </nav>
+</header>
+
+<main>
+    <section class="hero section container reveal" id="home">
+        <div>
+            <p class="starter">WELCOME TO MY PORTFOLIO</p>
+            <h1>Hi, I'm <span>Vijesh Kumar</span><br>Developer &amp; AI Enthusiast</h1>
+            <p class="short_intro">I build useful digital experiences through web technologies, programming, and artificial intelligence.</p>
+            <div class="actions">
+                <a class="btn primary" href="#projects">Explore Projects</a>
+                <a class="btn secondary" href="#contact">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section container reveal" id="projects">
+        <div class="section-heading">
+            <p class="starter">RECENT WORK</p>
+            <h2>Featured Projects</h2>
+            <p>Browse projects by category.</p>
+        </div>
+
+        <div class="filters" id="projectFilters">
+            <button class="filter active">All</button>
+            <button class="filter">Data Pipelines</button>
+            <button class="filter">Machine Learning</button>
+            <button class="filter">Web Development</button>
+        </div>
+
+        <input class="search" id="searchInput" type="search" placeholder="Search projects by title, tag or keyword...">
+
+        <p class="project-status" id="projectStatus">Loading projects...</p>
+        <div class="project-grid" id="projectGrid"></div>
+    </section>
+
+    <section class="section container reveal" id="about">
+        <div class="section-heading">
+            <p class="starter">WHO AM I?</p>
+            <h2>About &amp; Skills</h2>
+        </div>
+
+        <div class="about-grid">
+            <article class="panel">
+                <img class="profile-photo" src="img/Profile_pic.png" alt="Picture of Vijesh Kumar" width="120" height="120">
+                <h3>About Me</h3>
+                <p>I'm Vijesh Kumar, a BSCS-AI student interested in software development, machine learning, Linux, and building practical technology solutions.</p>
+                <p>My focus is continuous learning, problem solving, and creating useful products.</p>
+            </article>
+
+            <article class="panel">
+                <h3>Technical Skills</h3>
+                <div class="skill-list">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+                    <span>Python</span>
+                    <span>AI / ML</span>
+                    <span>Git</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="section container reveal" id="services">
+        <div class="section-heading">
+            <p class="starter">WHAT I CAN DO</p>
+            <h2>Services</h2>
+        </div>
+
+        <div class="service-grid">
+            <article class="panel">
+                <!--<div class="service-icon">⌘</div>-->
+                <h3>Web Development</h3>
+                <span class="badge">Upwork</span>
+                <p>Responsive interfaces using HTML, CSS, and JavaScript.</p>
+            </article>
+
+            <article class="panel">
+               <!--<div class="service-icon">✦</div>-->
+                <h3>AI &amp; Data Projects</h3>
+                <span class="badge">Fiverr</span>
+                <p>Learning and prototyping data-driven and machine-learning solutions.</p>
+            </article>
+
+            <article class="panel">
+               <!-- <div class="service-icon">⚙</div>-->
+                <h3>Frontend Interaction</h3>
+                <span class="badge">Upwork &amp; Fiverr</span>
+                <p>Interactive UI, browser storage, and client-side validation.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="section container reveal" id="contact">
+        <div class="section-heading">
+            <p class="starter">GET IN TOUCH</p>
+            <h2>Contact Me</h2>
+            <p>Have a project or question? Send me a message.</p>
+        </div>
+
+        <form class="contact-form panel" id="contactForm" novalidate>
+            <label for="name">Your name</label>
+            <input id="name" type="text" placeholder="Enter your name" required>
+            <small class="error" id="nameError"></small>
+
+            <label for="email">Email address</label>
+            <input id="email" type="email" placeholder="name@example.com" required>
+            <small class="error" id="emailError"></small>
+
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" maxlength="300" placeholder="Write between 10 and 300 characters..." required></textarea>
+            <small class="counter" id="messageCount">0 / 300</small>
+            <small class="error" id="messageError"></small>
+
+            <button class="btn primary" type="submit">Send Message</button>
+            <p class="form-status" id="formStatus"></p>
+            
+        </form>
+
+        <p class="social">
+            <a href="https://github.com/VijeshKumar8086" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="#" target="_blank" rel="noopener noreferrer">Upwork</a>
+            <a href="#" target="_blank" rel="noopener noreferrer">Fiverr</a>
+        </p>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Vijesh Kumar. Built with HTML, CSS &amp; JavaScript.</p>
+</footer>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
